@@ -19,6 +19,8 @@ The lead candidate was developed using an integrated machine learning and physic
 ## Web Application
 We have also developed a Gradio application for protein redesign using ProteinMPNN and structural refinement with OpenMM. The interactive web interface can be accessed [here](https://42cummer-broteinshake.hf.space/)
 
+**Note**: Folding API is broken, so Part 1 (Sequence Generation) can be run in the Gradio interface
+
 Evaluated the pipeline on 1UBQ (ubiquitin) and 1PGA (Protein G) benchmarks, achieving 0.42 Å core RMSD (pLDDT $> 80$) and high-fidelity scaffold preservation.
 
 ## Project Results
